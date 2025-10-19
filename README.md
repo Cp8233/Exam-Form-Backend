@@ -29,6 +29,7 @@ The system allows students to register, submit exam forms, make payments (via Ra
 git clone 
 cd exam-form-backend
 Install dependencies = composer install
+php artisan migrate
 
 All APIs are included in the Postman collection:
 Exam Form.postman_collection.json
