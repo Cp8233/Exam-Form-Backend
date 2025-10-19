@@ -1,0 +1,388 @@
+{
+	"info": {
+		"_postman_id": "bbbb5d74-0d12-4697-a59c-c69c4ca0ade1",
+		"name": "Exam Form",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41655056",
+		"_collection_link": "https://apkabudget.postman.co/workspace/My-Workspace~403202b0-4a51-41ed-8e34-8a7ea34edd02/collection/41655056-bbbb5d74-0d12-4697-a59c-c69c4ca0ade1?action=share&source=collection_link&creator=41655056"
+	},
+	"item": [
+		{
+			"name": "student register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Student",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "student1@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/register",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "student login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "email",
+							"value": "student@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "profile",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NjA4ODA4NTIsImV4cCI6MTc2MDg4NDQ1MiwibmJmIjoxNzYwODgwODUyLCJqdGkiOiJkYzJBZXBZc2UxNTAxWmNHIiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.2UmVJuXzv6Y158ODXqEUYr_zZ9wfOqsO6c3pYk1Hn-k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/profile",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"profile"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "logout",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NjA4ODA4NTIsImV4cCI6MTc2MDg4NDQ1MiwibmJmIjoxNzYwODgwODUyLCJqdGkiOiJkYzJBZXBZc2UxNTAxWmNHIiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.2UmVJuXzv6Y158ODXqEUYr_zZ9wfOqsO6c3pYk1Hn-k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/logout",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"logout"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "fill form",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NjA4ODA4NTIsImV4cCI6MTc2MDg4NDQ1MiwibmJmIjoxNzYwODgwODUyLCJqdGkiOiJkYzJBZXBZc2UxNTAxWmNHIiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.2UmVJuXzv6Y158ODXqEUYr_zZ9wfOqsO6c3pYk1Hn-k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "full_name",
+							"value": "student",
+							"type": "text"
+						},
+						{
+							"key": "father_name",
+							"value": "student's father",
+							"type": "text"
+						},
+						{
+							"key": "dob",
+							"value": "2003-01-15",
+							"type": "text"
+						},
+						{
+							"key": "course",
+							"value": "BCA",
+							"type": "text"
+						},
+						{
+							"key": "roll_number",
+							"value": "5",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "Noida",
+							"type": "text"
+						},
+						{
+							"key": "photo",
+							"type": "file",
+							"src": "/C:/Users/Dell/Downloads/profile.jpeg"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/exam/submit",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"submit"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "my exam detail",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NjA4ODA4NTIsImV4cCI6MTc2MDg4NDQ1MiwibmJmIjoxNzYwODgwODUyLCJqdGkiOiJkYzJBZXBZc2UxNTAxWmNHIiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.2UmVJuXzv6Y158ODXqEUYr_zZ9wfOqsO6c3pYk1Hn-k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/exam/my",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"my"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "payment initiate",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NjA4ODA4NTIsImV4cCI6MTc2MDg4NDQ1MiwibmJmIjoxNzYwODgwODUyLCJqdGkiOiJkYzJBZXBZc2UxNTAxWmNHIiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.2UmVJuXzv6Y158ODXqEUYr_zZ9wfOqsO6c3pYk1Hn-k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "exam_detail_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "amount",
+							"value": "100",
+							"type": "text"
+						},
+						{
+							"key": "gateway",
+							"value": "razorpay",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/exam/payment/initiate",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"payment",
+						"initiate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "payment verify",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NjA4ODA4NTIsImV4cCI6MTc2MDg4NDQ1MiwibmJmIjoxNzYwODgwODUyLCJqdGkiOiJkYzJBZXBZc2UxNTAxWmNHIiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.2UmVJuXzv6Y158ODXqEUYr_zZ9wfOqsO6c3pYk1Hn-k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "exam_detail_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "transaction_id",
+							"value": "transaction",
+							"type": "text"
+						},
+						{
+							"key": "status",
+							"value": "success",
+							"type": "text"
+						},
+						{
+							"key": "amount",
+							"value": "100",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/exam/payment/verify",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"payment",
+						"verify"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
