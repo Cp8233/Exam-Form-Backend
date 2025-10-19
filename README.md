@@ -26,7 +26,7 @@ The system allows students to register, submit exam forms, make payments (via Ra
 
 1. **Clone the repository**
 ```bash
-git clone 
+git clone https://github.com/Cp8233/Exam-Form-Backend.git
 cd exam-form-backend
 Install dependencies = composer install
 php artisan migrate
